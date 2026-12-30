@@ -1,0 +1,55 @@
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+styles-7QBDM3EQ.css   | styles        |   1.77 MB |               121.80 kB
+main-4F3VSZT3.js      | main          |   1.22 MB |               235.21 kB
+chunk-UNWXFKHX.js     | -             | 268.18 kB |                64.02 kB
+chunk-EPYVJTMB.js     | -             | 259.84 kB |                71.61 kB
+polyfills-LHPONZUS.js | polyfills     |  34.52 kB |                11.28 kB
+chunk-XDLDGRT7.js     | -             |   1.64 kB |               712 bytes
+
+                      | Initial total |   3.55 MB |               504.64 kB
+
+Lazy chunk files      | Names         |  Raw size | Estimated transfer size
+chunk-HE5ITA2R.js     | index         | 959.65 kB |               224.52 kB
+chunk-4YMKATEP.js     | index         | 400.51 kB |                23.75 kB
+chunk-HUJEZQPF.js     | -             | 374.49 kB |               102.79 kB
+chunk-YCL5XEZF.js     | -             | 322.95 kB |                90.72 kB
+chunk-6ZKAMIXW.js     | index         | 103.98 kB |                26.85 kB
+chunk-SWYAKPIQ.js     | index         |  98.36 kB |                22.64 kB
+chunk-HJTJKGB2.js     | -             |  86.95 kB |                28.28 kB
+chunk-XBHUA7NQ.js     | index         |  83.77 kB |                24.28 kB
+chunk-2HAFLZ7N.js     | index         |  52.99 kB |                16.62 kB
+chunk-MMODNNME.js     | index         |  45.65 kB |                14.52 kB
+chunk-ZR6GGCDV.js     | index         |  44.67 kB |                15.47 kB
+chunk-LNAU4T7J.js     | sql           |  37.09 kB |                 9.60 kB
+chunk-FQXEHB2W.js     | -             |  35.45 kB |                11.41 kB
+chunk-L4UWQI34.js     | index         |  32.42 kB |                11.34 kB
+chunk-7RD4RDXW.js     | index         |  31.30 kB |                11.11 kB
+...and 114 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [19.311 seconds]
+
+▲ [WARNING] angular:styles/component:scss;4877855edcc7a7b9ca04dd61284e5169d0a003864f44d973a5208bf41078661b;/private/var/folders/97/d7rlysvj4dbfbdwfxkmx5ryr0000gn/T/tmp.b85y7L7tjt/apps/desktop/src/app/pages/library/library.component.ts exceeded maximum budget. Budget 6.14 kB was not met by 668 bytes with a total of 6.81 kB.
+
+
+▲ [WARNING] angular:styles/component:scss;f74b86ac761d9287a81d3c59dbfe70df46d6720fb2eeb98e9b9594794f82a300;/private/var/folders/97/d7rlysvj4dbfbdwfxkmx5ryr0000gn/T/tmp.b85y7L7tjt/apps/desktop/src/app/components/extracted-doc-viewer/extracted-doc-viewer.component.ts exceeded maximum budget. Budget 6.14 kB was not met by 360 bytes with a total of 6.50 kB.
+
+
+▲ [WARNING] angular:styles/component:scss;f8632e2d97acb6af6b7a35f4d1f52ba52f481dd62a84e557302e0ef030e9dce7;/private/var/folders/97/d7rlysvj4dbfbdwfxkmx5ryr0000gn/T/tmp.b85y7L7tjt/apps/desktop/src/app/pages/ask/ask.component.ts exceeded maximum budget. Budget 6.14 kB was not met by 3.46 kB with a total of 9.60 kB.
+
+
+▲ [WARNING] Module 'extend' used by '../../../../../../../../../Volumes/CHAOS/VNPT/AI/Personal-memory/node_modules/unified/lib/index.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+▲ [WARNING] Module 'acorn-jsx' used by '../../../../../../../../../Volumes/CHAOS/VNPT/AI/Personal-memory/node_modules/micromark-extension-mdxjs/index.js' is not ESM
+
+  CommonJS or AMD dependencies can cause optimization bailouts.
+  For more information see: https://angular.dev/tools/cli/build#configuring-commonjs-dependencies
+
+
+Output location: /private/var/folders/97/d7rlysvj4dbfbdwfxkmx5ryr0000gn/T/tmp.b85y7L7tjt/apps/desktop/dist/desktop
+
