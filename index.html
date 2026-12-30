@@ -4,9 +4,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Personal Memory — Bộ nhớ thứ hai của bạn</title>
 <meta name="description" content="Lưu ghi chú, tài liệu và trang web trên máy tính. Tìm lại thông tin và hỏi AI có dẫn nguồn với Personal Memory.">
-<link rel="icon" href="icon.png">
+<link rel="icon" href="images/icon.png">
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#101f39;font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}body:before{content:"";position:absolute;inset:0 0 auto;height:940px;background:linear-gradient(#fff6,transparent 46%,transparent 81%,white),url(sky.jpg) center top/100% 100%;z-index:-1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#101f39;font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}body:before{content:"";position:absolute;inset:0 0 auto;height:940px;background:linear-gradient(#fff6,transparent 46%,transparent 81%,white),url(images/sky.jpg) center top/100% 100%;z-index:-1}
 a{text-decoration:none;color:inherit}button,input{font:inherit;color:inherit}button{cursor:pointer;border:none;background:none}svg{width:19px;height:19px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 header,nav,.brand,.actions,.pill,.tag,.bar,.row,footer{display:flex;align-items:center}header,footer{max-width:1190px;margin:auto;justify-content:space-between;padding:23px 30px}.brand{font-size:21px;font-weight:700;letter-spacing:-.9px;gap:9px}.brand img{width:40px}nav{gap:37px;font-size:15px;font-weight:500}nav a:hover,footer a:hover{color:#235be7}.pill{gap:10px;border-radius:40px;background:#101f39;color:white;font-weight:600;padding:15px 25px;justify-content:center;transition:.2s}.pill:hover{transform:translateY(-2px);box-shadow:0 6px 20px #14347135}header .pill{font-size:14px;padding:11px 21px}
 .hero{text-align:center;padding:66px 16px 0}.tag{display:inline-flex;gap:7px;padding:6px 14px;border:1px solid white;border-radius:30px;background:#ffffff91;font-size:13px;font-weight:500;color:#254574}.tag svg{color:#225def;width:16px}h1{font-size:clamp(58px,6.5vw,98px);letter-spacing:-.069em;line-height:1.07;margin:23px auto 20px;font-weight:650}em{font-family:Georgia,'Times New Roman',serif;font-weight:400;color:#2861de;letter-spacing:-.055em}.hero p{font-size:19px;color:#42526a;margin:0 auto;max-width:610px;text-wrap:balance}.actions{gap:14px;justify-content:center;margin:30px auto 13px}.primary{background:linear-gradient(#3978ff,#1955e3);box-shadow:0 5px 15px #1859d331,inset 0 1px 2px #ffffff94}.light{background:#fffc;color:#192a46;border:1px solid #cedbee}.hero small{color:#52627b}
@@ -20,12 +20,12 @@ dialog{width:min(440px,94vw);border:0;border-radius:24px;padding:26px;color:inhe
 @media(max-width:360px){header .brand{font-size:14px}header .brand img{width:25px}header .tools{gap:3px}}
 @media(max-width:560px){header .pill span{display:none}header .pill{padding:10px}.tools{gap:6px}#language{font-size:12px;padding:8px}header{padding-inline:10px}}
 
-</style><link rel="stylesheet" href="preview.css?v=14">
-<header id="top"><a class="brand" href="#top"><img src="icon.png" alt="">Personal Memory</a><nav><a href="#features"><span data-en="Features">Tính năng</span></a><a href="#privacy"><span data-en="Privacy">Quyền riêng tư</span></a><a href="#faq"><span data-en="FAQ">Câu hỏi thường gặp</span></a></nav><div class="tools"><label class="theme-control"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="theme-icon"/></svg><select id="theme" aria-label="Giao diện"><option value="system" data-en="System">Hệ thống</option><option value="light" data-en="Light">Sáng</option><option value="dark" data-en="Dark">Tối</option></select></label><div class="languages">
+</style><link rel="stylesheet" href="css/preview.css?v=14">
+<header id="top"><a class="brand" href="#top"><img src="images/icon.png" alt="">Personal Memory</a><nav><a href="#features"><span data-en="Features">Tính năng</span></a><a href="#privacy"><span data-en="Privacy">Quyền riêng tư</span></a><a href="#faq"><span data-en="FAQ">Câu hỏi thường gặp</span></a></nav><div class="tools"><label class="theme-control"><svg aria-hidden="true" viewBox="0 0 24 24"><path id="theme-icon"/></svg><select id="theme" aria-label="Giao diện"><option value="system" data-en="System">Hệ thống</option><option value="light" data-en="Light">Sáng</option><option value="dark" data-en="Dark">Tối</option></select></label><div class="languages">
 <button id="language" aria-expanded="false" aria-controls="language-options"></button>
 <div id="language-options" hidden>
-  <button value="vi" lang="vi"><img src="flag-vn.svg" alt=""><span>Tiếng Việt</span></button>
-  <button value="en" lang="en"><img src="flag-gb.svg" alt=""><span>English</span></button>
+  <button value="vi" lang="vi"><img src="images/flag-vn.svg" alt=""><span>Tiếng Việt</span></button>
+  <button value="en" lang="en"><img src="images/flag-gb.svg" alt=""><span>English</span></button>
 </div></div><button class="pill" data-download aria-haspopup="dialog"><i data-i="download"></i><span data-en="Download">Tải ứng dụng</span></button></div></header>
 <main>
 <div class="intro">
@@ -41,7 +41,7 @@ dialog{width:min(440px,94vw);border:0;border-radius:24px;padding:26px;color:inhe
 <small data-en="macOS 14+ (or 13.3+) · Windows 10/11 64-bit">macOS 14+ (hoặc 13.3+) · Windows 10/11 64-bit</small>
 </div>
 </div>
-<a class="notebook" href="#screenshots" aria-label="Pemory demo"><img src="home.png" alt="Personal Memory"></a>
+<a class="notebook" href="#screenshots" aria-label="Pemory demo"><img src="images/home.png" alt="Personal Memory"></a>
 <div class="highlights">
 <a href="#privacy"><i data-i="shield"></i><span data-en="Local storage">Lưu trên máy</span></a>
 <a href="#search"><i data-i="search"></i><span data-en="Offline search">Tìm kiếm ngoại tuyến</span></a>
@@ -63,35 +63,35 @@ dialog{width:min(440px,94vw);border:0;border-radius:24px;padding:26px;color:inhe
 </article>
 
 <article class="story tone1 reverse" id="library">
-<div class="scene"><img loading="lazy" src="screen-3.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-3.png" alt=""></div>
 <div><i data-i="grid"></i><h3 data-en="Personal library">Thư viện cá nhân</h3><p data-en="Filter images, websites, documents or notes. Switch between grid and list views.">Lọc theo ảnh, trang web, tài liệu hoặc ghi chú. Chuyển giữa dạng lưới và danh sách.</p><a href="#screenshots" data-route="library"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
 <article class="story tone2" id="collections">
-<div class="scene"><img loading="lazy" src="screen-4.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-4.png" alt=""></div>
 <div><i data-i="folder"></i><h3 data-en="Collections">Bộ sưu tập</h3><p data-en="Group resources by project. Remove a collection without deleting its contents.">Gom tài liệu theo từng dự án. Xóa bộ sưu tập mà vẫn giữ các mục bên trong.</p><a href="#screenshots" data-route="collections"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
 <article class="story tone3 reverse" id="inbox">
-<div class="scene"><img loading="lazy" src="screen-2.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-2.png" alt=""></div>
 <div><i data-i="inbox"></i><h3 data-en="Background tasks">Theo dõi xử lý nền</h3><p data-en="Track thumbnail generation, text recognition and indexing after a capture.">Kiểm tra tiến độ tạo ảnh thu nhỏ, nhận dạng chữ và lập chỉ mục sau khi lưu.</p><a href="#screenshots" data-route="inbox"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
 <div class="midway">
-<div class="stack" aria-hidden="true"><img loading="lazy" src="screen-3.png" alt=""><img loading="lazy" src="screen-4.png" alt=""></div>
+<div class="stack" aria-hidden="true"><img loading="lazy" src="images/screen-3.png" alt=""><img loading="lazy" src="images/screen-4.png" alt=""></div>
 <div><h2><span data-en="More than a place for notes.">Không chỉ là nơi lưu ghi chú.</span></h2><button class="pill primary" data-download aria-haspopup="dialog"><i data-i="download"></i><span data-en="Download">Tải ứng dụng</span></button></div></div>
 <article class="story tone4" id="search">
-<div class="scene"><img loading="lazy" src="screen-5.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-5.png" alt=""></div>
 <div><i data-i="search"></i><h3 data-en="Flexible search">Tìm kiếm không dấu</h3><p data-en="Try “meeting” to find your project meeting note. Narrow results to one collection.">Gõ “lich hop” để tìm “Lịch họp dự án”. Thu hẹp kết quả theo bộ sưu tập.</p><a href="#screenshots" data-route="search"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
 <article class="story tone5 reverse" id="ask">
-<div class="scene"><img loading="lazy" src="screen-6.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-6.png" alt=""></div>
 <div><i data-i="ai"></i><h3 data-en="Answers with sources">Hỏi đáp có dẫn nguồn</h3><p data-en="Revisit conversations and open cited notes to verify answers in your library.">Xem lại hội thoại và mở nguồn trích dẫn để kiểm tra câu trả lời ngay trong thư viện.</p><a href="#screenshots" data-route="ask"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
 <article class="story tone0" id="models">
-<div class="scene"><img loading="lazy" src="screen-7.png" alt=""></div>
+<div class="scene"><img loading="lazy" src="images/screen-7.png" alt=""></div>
 <div><i data-i="chip"></i><h3 data-en="AI Model Hub">Quản lý mô hình AI</h3><p data-en="Review installed models, configure cloud providers and inspect hardware support.">Xem mô hình cài trên máy, cấu hình dịch vụ đám mây và kiểm tra phần cứng.</p><a href="#screenshots" data-route="models"><span data-en="Try in demo">Thử trong demo</span> ↗</a></div>
 </article>
 
@@ -120,15 +120,15 @@ dialog{width:min(440px,94vw);border:0;border-radius:24px;padding:26px;color:inhe
 <details><summary><span data-en="Which computers support Personal Memory?">Máy nào có thể cài Personal Memory?</span></summary><p><span data-en="Personal Memory supports Apple silicon Macs, Intel Macs and Windows x64. On a Mac, open the Apple menu → About This Mac to check your processor.">Personal Memory có bản cho Mac dùng chip Apple Silicon, Mac dùng bộ xử lý Intel và Windows x64. Trên Mac, mở menu Apple → Giới thiệu về máy Mac này để kiểm tra loại chip.</span></p></details>
 <details><summary><span data-en="How do I install it on macOS?">Cài đặt trên macOS như thế nào?</span></summary><p><span data-en="Download and open the DMG file, drag Personal Memory into Applications, then launch it from there.">Tải và mở tệp DMG, kéo Personal Memory vào thư mục Applications rồi mở ứng dụng từ đó.</span></p></details>
 <details><summary><span data-en="Do I need AI to find notes?">Tôi có cần cài AI để tìm ghi chú không?</span></summary><p><span data-en="No. Keyword search works without AI. For local AI answers, install a compatible model in the app.">Không. Tìm kiếm theo từ khóa hoạt động độc lập với AI. Để hỏi đáp cục bộ, hãy cài mô hình tương thích trong ứng dụng.</span></p></details></section></main>
-<footer><a class="brand" href="#top"><img src="icon.png" alt="">Personal Memory</a><nav><a href="#features"><span data-en="Features">Tính năng</span></a><a href="#screenshots">Demo</a><a href="#privacy"><span data-en="Privacy">Quyền riêng tư</span></a><a href="#faq">FAQ</a></nav><a href="#top"><span data-en="Back to top ↑">Về đầu trang ↑</span></a></footer>
+<footer><a class="brand" href="#top"><img src="images/icon.png" alt="">Personal Memory</a><nav><a href="#features"><span data-en="Features">Tính năng</span></a><a href="#screenshots">Demo</a><a href="#privacy"><span data-en="Privacy">Quyền riêng tư</span></a><a href="#faq">FAQ</a></nav><a href="#top"><span data-en="Back to top ↑">Về đầu trang ↑</span></a></footer>
 <dialog aria-labelledby="download-title">
 <form method="dialog"><button aria-label="Đóng">×</button></form>
 <h2 id="download-title"><span data-en="Download Personal Memory">Tải Personal Memory</span></h2>
 <p><strong data-en="Supported operating systems:">Hệ điều hành hỗ trợ:</strong><br>
 <span data-en="macOS 14+ (or 13.3+)">macOS 14+ (hoặc 13.3+)</span> · Windows 10/11 64-bit</p>
-<a class="platform" href="Personal-Memory-0.1.0.dmg" download><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17 12.7c0-2.6 2.2-4 2.3-4.1-1.3-1.9-3.3-2.2-4-2.2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-1-1.9 0-3.7 1.1-4.7 2.9-2 3.5-.5 8.7 1.4 11.5.9 1.3 2 2.7 3.4 2.6 1.4 0 1.9-.9 3.6-.9s2.2.9 3.7.9 2.5-1.3 3.4-2.6c1.1-1.6 1.6-3.2 1.6-3.3-.1 0-3-1.2-3-4.8M15.5 4.6c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.3.1 2.7-.7 3.6-1.7"/></svg><span>Mac Apple Silicon<small><span data-en="Version 0.1.0 · DMG · 22 MB">Phiên bản 0.1.0 · DMG · 22 MB</span></small></span><i data-i="download"></i></a>
-<div class="platform" aria-disabled="true"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17 12.7c0-2.6 2.2-4 2.3-4.1-1.3-1.9-3.3-2.2-4-2.2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-1-1.9 0-3.7 1.1-4.7 2.9-2 3.5-.5 8.7 1.4 11.5.9 1.3 2 2.7 3.4 2.6 1.4 0 1.9-.9 3.6-.9s2.2.9 3.7.9 2.5-1.3 3.4-2.6c1.1-1.6 1.6-3.2 1.6-3.3-.1 0-3-1.2-3-4.8M15.5 4.6c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.3.1 2.7-.7 3.6-1.7"/></svg><span>Mac Intel<small><span data-en="Download link not available yet">Chưa có liên kết tải</span></small></span></div>
-<div class="platform" aria-disabled="true"><svg viewBox="0 0 24 24" style="fill:#2467ed;stroke:none"><path d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></svg><span>Windows x64<small><span data-en="Download link not available yet">Chưa có liên kết tải</span></small></span></div>
+<a class="platform" href="https://script.google.com/macros/s/AKfycbzO-_Wa553y-tS_JbnUoRwrrzPFxYDu14sVo1F2vGlU7a3yrikvxsDJsrn8GkrCPPjz/exec?action=download&os=macos&arch=aarch64" download><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17 12.7c0-2.6 2.2-4 2.3-4.1-1.3-1.9-3.3-2.2-4-2.2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-1-1.9 0-3.7 1.1-4.7 2.9-2 3.5-.5 8.7 1.4 11.5.9 1.3 2 2.7 3.4 2.6 1.4 0 1.9-.9 3.6-.9s2.2.9 3.7.9 2.5-1.3 3.4-2.6c1.1-1.6 1.6-3.2 1.6-3.3-.1 0-3-1.2-3-4.8M15.5 4.6c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.3.1 2.7-.7 3.6-1.7"/></svg><span>Mac Apple Silicon<small><span data-en="Version 0.1.0 · DMG · 22 MB">Phiên bản 0.1.0 · DMG · 22 MB</span></small></span><i data-i="download"></i></a>
+<a class="platform" href="https://script.google.com/macros/s/AKfycbzO-_Wa553y-tS_JbnUoRwrrzPFxYDu14sVo1F2vGlU7a3yrikvxsDJsrn8GkrCPPjz/exec?action=download&os=macos&arch=x86_64"><svg viewBox="0 0 24 24" style="fill:currentColor;stroke:none"><path d="M17 12.7c0-2.6 2.2-4 2.3-4.1-1.3-1.9-3.3-2.2-4-2.2-1.7-.2-3.3 1-4.1 1-.9 0-2.2-1-3.6-1-1.9 0-3.7 1.1-4.7 2.9-2 3.5-.5 8.7 1.4 11.5.9 1.3 2 2.7 3.4 2.6 1.4 0 1.9-.9 3.6-.9s2.2.9 3.7.9 2.5-1.3 3.4-2.6c1.1-1.6 1.6-3.2 1.6-3.3-.1 0-3-1.2-3-4.8M15.5 4.6c.8-1 1.4-2.4 1.2-3.8-1.2.1-2.7.8-3.5 1.8-.8.9-1.5 2.3-1.3 3.7 1.3.1 2.7-.7 3.6-1.7"/></svg><span>Mac Intel<small><span data-en="Download">Tải xuống</span></small></span></a>
+<a class="platform" href="https://script.google.com/macros/s/AKfycbzO-_Wa553y-tS_JbnUoRwrrzPFxYDu14sVo1F2vGlU7a3yrikvxsDJsrn8GkrCPPjz/exec?action=download&os=windows"><svg viewBox="0 0 24 24" style="fill:#2467ed;stroke:none"><path d="M2 2h9v9H2zM13 2h9v9h-9zM2 13h9v9H2zM13 13h9v9h-9z"/></svg><span>Windows x64<small><span data-en="Download">Tải xuống</span></small></span></a>
 <p><span data-en="On a Mac, open the Apple menu → About This Mac and look for Chip or Processor to choose the right version.">Để chọn đúng bản Mac, mở menu Apple → Giới thiệu về máy Mac này và xem mục Chip hoặc Bộ xử lý.</span></p>
 </dialog>
 

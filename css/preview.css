@@ -20,7 +20,7 @@
 html[data-theme="dark"] {
   background:#090f1e;color-scheme:dark;
   body { color:#f1f5ff }
-  body:before { background-image:linear-gradient(#071326d9,#0b1933cf 50%,#10264a80 77%,#090f1e),url(sky.jpg) }
+  body:before { background-image:linear-gradient(#071326d9,#0b1933cf 50%,#10264a80 77%,#090f1e),url(../images/sky.jpg) }
   em,nav a:hover,footer a:hover,.tag svg,#features article a,#features article svg,.platform svg:last-child { color:#91b9ff }
   .hero p,.hero small,section p,.preview-head small,dialog p,.platform small { color:#bfcee5 }
   .theme-control,.tag,#language,.light,dialog button { color:#eef5ff;background:#1a2a46db;border-color:#435775 }
